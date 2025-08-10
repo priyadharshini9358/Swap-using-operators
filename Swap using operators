@@ -1,0 +1,55 @@
+import java.util.Scanner;
+
+public class SwapUsingOperators {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+       
+        System.out.print("Enter first number (a): ");
+        int a = sc.nextInt();
+        System.out.print("Enter second number (b): ");
+        int b = sc.nextInt();
+
+        System.out.println("\nOriginal: a = " + a + ", b = " + b);
+
+       
+        a = a + b;
+        b = a - b;
+        a = a - b;
+        System.out.println("After Arithmetic Swap: a = " + a + ", b = " + b);
+
+     
+        a = a + b;
+        b = a - b;
+        a = a - b;
+
+     
+        a = a ^ b;
+        b = a ^ b;
+        a = a ^ b;
+        System.out.println("After Bitwise XOR Swap: a = " + a + ", b = " + b);
+
+        a = a ^ b;
+        b = a ^ b;
+        a = a ^ b;
+
+        if (a != 0 && b != 0) {
+            a = a * b;
+            b = a / b;
+            a = a / b;
+            System.out.println("After Multiplication Swap: a = " + a + ", b = " + b);
+        } else {
+            System.out.println("Multiplication method skipped due to 0.");
+        }
+
+        a = -a;
+        b = -b;
+        a = a + b;
+        b = a - b;
+        a = a - b;
+        a = -a;
+        b = -b;
+        System.out.println("After Unary Operator Swap: a = " + a + ", b = " + b);
+    }
+}
+
